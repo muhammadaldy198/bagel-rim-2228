@@ -1,6 +1,6 @@
 import os
 
-# Hero: everything-bagel butter. Texture: sesame crunch. Bite: bagel-best.
+# One hero, one texture, one bite: bagel butter, sesame crunch, best bite.
 TEXT = (
     "Fry one egg in 1 teaspoon everything-bagel butter 2 minutes: "
     "sesame-garlic crunch rims the white and the runny yolk tastes "
